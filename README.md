@@ -93,3 +93,4 @@ synent-task6-customersegmentation-leenachekuri/
     ├── customers_segmented.csv     # Segmented dataset
     └── task6_visualizations.png    # Cluster charts
 ```
+Thank You
